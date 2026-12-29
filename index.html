@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. S. Ragav — Embedded Systems Portfolio</title>
+<meta name="description" content="Portfolio of S. S. Ragav, Electronics and Communication Engineering student and aspiring embedded systems engineer. Projects, certifications, skills and technical events.">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1a2e; --card:#13203a; --card2:#16263f;
+    --text:#eef2f8; --muted:#a9b7cc; --accent:#38bdf8; --accent2:#34d399;
+    --border:rgba(148,184,230,.16); --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg));color:var(--text);line-height:1.65}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:700;letter-spacing:.02em;color:var(--text)}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  .links a{color:var(--muted)}
+  .links a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:84px 0 56px}
+  .eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+  h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;letter-spacing:-.02em}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .subtitle{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--muted);margin-top:16px;max-width:720px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;border:1px solid var(--border);color:var(--text);background:var(--card)}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  .btn.primary{background:linear-gradient(90deg,#0284c7,#059669);border:none;color:#fff}
+  section{padding:52px 0}
+  h2{font-size:1.9rem;letter-spacing:-.01em;margin-bottom:8px}
+  .section-sub{color:var(--muted);margin-bottom:28px;max-width:700px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+  .card h3{font-size:1.15rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.97rem}
+  .tag{display:inline-block;font-size:.78rem;font-weight:600;color:var(--accent2);border:1px solid rgba(52,211,153,.4);border-radius:999px;padding:2px 10px;margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-size:.93rem;color:var(--text)}
+  .skill-group{margin-bottom:22px}
+  .skill-group h3{font-size:1rem;color:var(--accent);margin-bottom:10px}
+  ul.clean{list-style:none}
+  ul.clean li{padding:16px 20px;background:var(--card);border:1px solid var(--border);border-radius:14px;margin-bottom:12px}
+  ul.clean li strong{display:block}
+  ul.clean li span{color:var(--muted);font-size:.94rem}
+  .timeline li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .date{color:var(--accent);font-size:.9rem;font-weight:600;white-space:nowrap}
+  footer{border-top:1px solid var(--border);padding:36px 0 48px;color:var(--muted);font-size:.94rem}
+  .contact-card{text-align:center;padding:44px 24px}
+  .contact-card p{color:var(--muted);max-width:560px;margin:10px auto 24px}
+  @media (max-width:560px){.hero{padding:56px 0 40px}section{padding:40px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">S. S. <span>Ragav</span></div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Electronics &amp; Communication Engineering</div>
+    <h1>Hi, I'm S. S. Ragav.<br><span class="grad">I build embedded systems.</span></h1>
+    <p class="subtitle">First-year ECE student at KPR Institute of Engineering and Technology, focused on ESP32, Arduino, sensors and microcontroller-based prototyping — turning hardware ideas into working prototypes.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View my projects</a>
+      <a class="btn" href="https://github.com/Ragav2009" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/s-s-ragav-092964402" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="section-sub">I'm an aspiring embedded systems engineer from Tiruppur, Tamil Nadu. My interests sit where hardware meets software: microcontrollers, electronics prototyping, IoT and hardware–software integration. I'm building those skills through practical projects, hackathons and continuous learning.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Education</span>
+        <h3>KPR Institute of Engineering and Technology</h3>
+        <p>B.E. — Electronics and Communication Engineering (First Year), Arasur, Tamil Nadu.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Upcoming</span>
+        <h3>SmartED Innovations</h3>
+        <p>Virtual Internship in Embedded Systems — offer received December 2026, scheduled to start 5 February 2027.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Beyond engineering</span>
+        <h3>Leadership &amp; sport</h3>
+        <p>Cultural Captain in Class 10, Sports Star for two consecutive years (2017–2019), and a karate black belt with multiple medals and trophies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <p class="section-sub">The tools and technologies I work with.</p>
+    <div class="skill-group">
+      <h3>Programming</h3>
+      <div class="chips"><span class="chip">C</span><span class="chip">Java</span><span class="chip">Python (Basic)</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Microcontrollers &amp; hardware</h3>
+      <div class="chips"><span class="chip">ESP32</span><span class="chip">Arduino UNO</span><span class="chip">Sensors</span><span class="chip">IR modules</span><span class="chip">OLED displays</span><span class="chip">Motors &amp; relays</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Development &amp; simulation tools</h3>
+      <div class="chips"><span class="chip">Arduino IDE</span><span class="chip">MATLAB</span><span class="chip">Simulink</span><span class="chip">Proteus</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Areas</h3>
+      <div class="chips"><span class="chip">Embedded systems prototyping</span><span class="chip">Hardware interfacing</span><span class="chip">Circuit simulation</span><span class="chip">IoT</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="section-sub">Hands-on builds where I applied embedded concepts to real problems.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">College team project</span>
+        <h3>Automatic Drowsiness Detection Smart Helmet</h3>
+        <p>A driver-safety prototype that detects drowsiness using an ESP32 microcontroller and IR-based eye-blink detection. When the rider's eyes stay closed beyond a threshold, a buzzer alerts them — sensing and microcontroller-based control working together.</p>
+        <p style="margin-top:14px"><a href="https://github.com/pranavmohang6-cloud/Drowsiness-detection-system" target="_blank" rel="noopener">View the code on GitHub →</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Individual school project</span>
+        <h3>Light-Detecting Rescue Robot</h3>
+        <p>A school-level science project: a rescue robot built around light detection as its core sensing concept, designed to respond to light in search-and-rescue style scenarios.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications &amp; professional learning</h2>
+    <p class="section-sub">Courses and certifications I've completed.</p>
+    <ul class="clean timeline">
+      <li><div><strong>Gemini Certified Student — K12</strong><span>Google for Education · valid through 11 November 2029</span></div><div class="date">Nov 2026</div></li>
+      <li><div><strong>Machine Learning Onramp</strong><span>MathWorks</span></div><div class="date">Dec 2026</div></li>
+      <li><div><strong>MATLAB Onramp</strong><span>MathWorks</span></div><div class="date">Sep 2026</div></li>
+      <li><div><strong>Simulink Onramp</strong><span>MathWorks</span></div><div class="date">Completed</div></li>
+      <li><div><strong>AI|E Workshop</strong><span>EC-Council · webinar</span></div><div class="date">Nov 2026</div></li>
+      <li><div><strong>e-Yantra Innovation Challenge 2026–27</strong><span>In-person ideation workshop, IIT Bombay's e-Yantra initiative</span></div><div class="date">Sep 2026</div></li>
+      <li><div><strong>WhiteHat Jr</strong><span>Programming course</span></div><div class="date">Completed</div></li>
+    </ul>
+  </section>
+
+  <section id="events">
+    <h2>Technical events &amp; presentations</h2>
+    <p class="section-sub">Hackathons, symposiums and workshops where I've built and presented.</p>
+    <ul class="clean timeline">
+      <li><div><strong>FUSION 2026 — 24-Hour Hardware Hackathon</strong><span>KPRIET · Smart Mobility and Transport theme · built a prototype with my team</span></div><div class="date">4–5 Dec 2026</div></li>
+      <li><div><strong>SRiSHTi 2K26 — National-Level Technical Symposium</strong><span>PSG College of Technology · presented a technical paper, “Volti Q”</span></div><div class="date">10–11 Oct 2026</div></li>
+      <li><div><strong>e-Yantra Innovation Challenge (eYIC) 2026–27 — Ideation Workshop</strong><span>PSG Institute of Technology and Applied Research · one-day in-person workshop under IIT Bombay's e-Yantra initiative</span></div><div class="date">13 Sep 2026</div></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="card contact-card">
+      <h2>Get in touch</h2>
+      <p>I'm always keen to connect about embedded systems, IoT and student engineering opportunities.</p>
+      <div class="cta" style="justify-content:center;margin-top:0">
+        <a class="btn primary" href="mailto:ssragav654@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/s-s-ragav-092964402" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Ragav2009" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 S. S. Ragav · Tiruppur, Tamil Nadu, India · Built with HTML &amp; CSS, hosted on GitHub Pages.</div>
+</footer>
+</body>
+</html>
